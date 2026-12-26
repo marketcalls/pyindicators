@@ -9,7 +9,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.widgets as widgets
 from matplotlib.patches import Rectangle
-from typing import Dict, List, Any, Tuple, Optional, Callable
+from typing import Dict, List, Any, Tuple, Optional, Callable, Union
 import warnings
 from pyindicators import pandas_wrapper as ta
 from pyindicators.easy import SmartDataFrame
